@@ -92,3 +92,18 @@ Untuk memutar dan mengatur suara.
 | Change Volume by      | Menaikkan atau menurunkan volume.     |
 | Set Volume to         | Mengatur volume tertentu.             |
 | Volume                | Mengetahui volume saat ini.           |
+
+### 4. Events (Kejadian)
+
+Untuk memulai program dan mengirim pesan.
+
+| Nama blok                  | Fungsi                                                       |
+| :------------------------- | :----------------------------------------------------------- |
+| When Green Flag Clicked    | Menjalankan kode saat bendera hijau diklik.                  |
+| When Key Pressed           | Menjalankan kode saat tombol keyboard ditekan.               |
+| When This Sprite Clicked   | Menjalankan kode saat karakter diklik.                       |
+| When Backdrop Switches to  | Menjalankan kode saat latar berubah.                         |
+| When Loudness Greater Than | Menjalankan kode saat suara melebihi batas tertentu.         |
+| Broadcast                  | Mengirim pesan ke sprite lain.                               |
+| Broadcast and Wait         | Mengirim pesan dan menunggu penerima menyelesaikan skripnya. |
+| When I Receive             | Menjalankan kode saat menerima pesan.                        |
