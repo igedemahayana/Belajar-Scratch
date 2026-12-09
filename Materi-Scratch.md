@@ -107,3 +107,21 @@ Untuk memulai program dan mengirim pesan.
 | Broadcast                  | Mengirim pesan ke sprite lain.                               |
 | Broadcast and Wait         | Mengirim pesan dan menunggu penerima menyelesaikan skripnya. |
 | When I Receive             | Menjalankan kode saat menerima pesan.                        |
+
+### 5. Control (Kendali)
+
+Untuk mengatur pengulangan, kondisi, waktu, dan clone.
+
+| Nama blok               | Fungsi                                   |
+| :---------------------- | :--------------------------------------- |
+| Wait 1 Seconds          | Menunggu selama waktu tertentu.          |
+| Repeat 10               | Mengulang perintah beberapa kali.        |
+| Forever                 | Mengulang perintah terus-menerus.        |
+| If Then                 | Menjalankan perintah jika kondisi benar. |
+| If Then Else            | Memilih antara dua tindakan.             |
+| Wait Until              | Menunggu sampai kondisi terpenuhi.       |
+| Repeat Until            | Mengulang sampai kondisi terpenuhi.      |
+| Stop All                | Menghentikan semua program.              |
+| When I Start as a Clone | Menjalankan kode ketika clone dibuat.    |
+| Create Clone of         | Membuat salinan karakter.                |
+| Delete This Clone       | Menghapus clone yang sedang berjalan.    |
