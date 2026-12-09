@@ -27,6 +27,21 @@
 
 <img src="images\Scratch Slide 7.jpg" alt="Scrath-Slide-02" width="100%">
 
+| No. | Konsep    | Penjelasan sederhana + analogi                                                                                        |
+| --- | --------- | --------------------------------------------------------------------------------------------------------------------- |
+| 1   | Sequence  | Urutan perintah. Seperti membuat mi instan: rebus air → masukkan mi → masukkan bumbu.                                 |
+| 2   | Loop      | Mengulang perintah. Seperti menyuruh robot tepuk tangan 5 kali.                                                       |
+| 3   | Condition | Membuat keputusan. Jika hujan, pakai payung. Jika tidak, jalan biasa.                                                 |
+| 4   | Variable  | Kotak penyimpanan data. Seperti celengan yang isinya bisa berubah.                                                    |
+| 5   | Boolean   | Jawaban hanya benar atau salah. Seperti pertanyaan: "Apakah kamu lapar?" Ya atau tidak.                               |
+| 6   | Operator  | Alat untuk menghitung, membandingkan, dan mengolah sesuatu. Seperti kalkulator (+, -, ×, ÷) atau membandingkan angka. |
+| 7   | Event     | Pemicu suatu aksi. Seperti menekan tombol bel, lalu bel berbunyi.                                                     |
+| 8   | Function  | Kumpulan perintah yang bisa dipakai berulang. Seperti resep memasak yang bisa digunakan kapan saja.                   |
+| 9   | Input     | Sesuatu yang kita masukkan. Seperti mengetik nama ke komputer.                                                        |
+| 10  | Output    | Hasil yang dikeluarkan komputer. Seperti komputer menampilkan tulisan "Halo!".                                        |
+| 11  | Debugging | Mencari dan memperbaiki kesalahan. Seperti mencari kenapa mainan robot tidak mau bergerak.                            |
+| 12  | Broadcast | Mengirim pesan ke karakter lain. Seperti ketua kelas berteriak "Mulai!", lalu semua teman mulai bekerja.              |
+
 ## 5. Tampilan Memilih Sprite di Scratch
 
 <img src="images\Scratch Slide 8.jpg" alt="Scrath-Slide-02" width="100%">
