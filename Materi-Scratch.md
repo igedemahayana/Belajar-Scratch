@@ -52,7 +52,7 @@
 
 ## 7. Penjelasan Semua Blok Kode Scratch
 
-#### 1. Motion (Gerakan)
+### 1. Motion (Gerakan)
 
 Untuk mengatur gerakan dan posisi karakter.
 
@@ -76,3 +76,19 @@ Untuk mengatur gerakan dan posisi karakter.
 | x Position               | Membaca posisi horizontal karakter.            |
 | y Position               | Membaca posisi vertikal karakter.              |
 | Direction                | Membaca arah karakter.                         |
+
+### 3. Sound (Suara)
+
+Untuk memutar dan mengatur suara.
+
+| Nama blok             | Fungsi                                |
+| :-------------------- | :------------------------------------ |
+| Play Sound Until Done | Memutar suara sampai selesai.         |
+| Start Sound           | Memulai suara tanpa menunggu selesai. |
+| Stop All Sounds       | Menghentikan semua suara.             |
+| Change Effect by      | Mengubah efek suara.                  |
+| Set Effect to         | Mengatur efek suara.                  |
+| Clear Sound Effects   | Menghapus efek suara.                 |
+| Change Volume by      | Menaikkan atau menurunkan volume.     |
+| Set Volume to         | Mengatur volume tertentu.             |
+| Volume                | Mengetahui volume saat ini.           |
