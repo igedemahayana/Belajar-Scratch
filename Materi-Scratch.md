@@ -49,3 +49,30 @@
 ## 6. Extension (Blok Tambahan) di Scratch
 
 <img src="images\Scratch Slide 9.jpg" alt="Scrath-Slide-02" width="100%">
+
+## 7. Penjelasan Semua Blok Kode Scratch
+
+#### 1. Motion (Gerakan)
+
+Untuk mengatur gerakan dan posisi karakter.
+
+| Nama blok                | Fungsi                                         |
+| :----------------------- | :--------------------------------------------- |
+| Move 10 Steps            | Menggerakkan karakter sejumlah langkah.        |
+| Turn Clockwise           | Memutar karakter searah jarum jam.             |
+| Turn Counterclockwise    | Memutar karakter berlawanan arah jarum jam.    |
+| Go to Random Position    | Memindahkan karakter ke posisi acak.           |
+| Go to x: y:              | Memindahkan karakter ke koordinat tertentu.    |
+| Glide to Random Position | Meluncur menuju posisi acak.                   |
+| Glide to x: y:           | Meluncur menuju koordinat tertentu.            |
+| Point in Direction       | Mengatur arah hadap karakter.                  |
+| Point Towards            | Mengarahkan karakter ke objek tertentu.        |
+| Change x by              | Mengubah posisi horizontal.                    |
+| Set x to                 | Menentukan posisi horizontal.                  |
+| Change y by              | Mengubah posisi vertikal.                      |
+| Set y to                 | Menentukan posisi vertikal.                    |
+| If on Edge, Bounce       | Membuat karakter memantul saat menyentuh tepi. |
+| Set Rotation Style       | Mengatur cara karakter berputar.               |
+| x Position               | Membaca posisi horizontal karakter.            |
+| y Position               | Membaca posisi vertikal karakter.              |
+| Direction                | Membaca arah karakter.                         |
