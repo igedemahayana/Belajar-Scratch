@@ -125,3 +125,15 @@ Untuk mengatur pengulangan, kondisi, waktu, dan clone.
 | When I Start as a Clone | Menjalankan kode ketika clone dibuat.    |
 | Create Clone of         | Membuat salinan karakter.                |
 | Delete This Clone       | Menghapus clone yang sedang berjalan.    |
+
+### 8. Variables (Variabel)
+
+Untuk menyimpan dan mengelola data.
+
+| Nama blok          | Fungsi                                   |
+| :----------------- | :--------------------------------------- |
+| Make a Variable    | Membuat variabel baru.                   |
+| Set Variable to    | Mengatur nilai variabel.                 |
+| Change Variable by | Menambah atau mengurangi nilai variabel. |
+| Show Variable      | Menampilkan nilai variabel di layar.     |
+| Hide Variable      | Menyembunyikan nilai variabel.           |
