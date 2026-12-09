@@ -137,3 +137,15 @@ Untuk menyimpan dan mengelola data.
 | Change Variable by | Menambah atau mengurangi nilai variabel. |
 | Show Variable      | Menampilkan nilai variabel di layar.     |
 | Hide Variable      | Menyembunyikan nilai variabel.           |
+
+### 9. My Blocks (Blok Buatanku)
+
+Untuk membuat perintah sendiri.
+
+| Fitur / blok               | Fungsi                                                            |
+| :------------------------- | :---------------------------------------------------------------- |
+| Make a Block               | Membuat blok perintah sendiri.                                    |
+| Define                     | Menentukan isi atau perintah blok buatan.                         |
+| Custom Block               | Memanggil blok yang sudah dibuat.                                 |
+| Add Parameter              | Menambahkan informasi masukan pada blok.                          |
+| Run without Screen Refresh | Menjalankan blok tanpa memperbarui tampilan di setiap langkahnya. |
